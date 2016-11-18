@@ -2,6 +2,9 @@
 
 * 소스 코드 분석
   1. VS 2015에 맞게 코드 수정
+    - 수정 부분 명시
   2. 각 함수별 역할
+    - VA, Virtualsize, SizeofRaw, Ptr2Raw, Characteristics 기능별 체크
   3. 프로그램 흐름
   4. example
+    - 2번, 3번 활용
