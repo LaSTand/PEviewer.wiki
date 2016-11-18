@@ -11,7 +11,6 @@
                  `ImportDirAddr = RAW2offset(ImportsVA, sinfo);`
     - 157 line : `IMAGE_IMPORT_... Imported[count -1];`   -> 92 line과 동일한 문제
                  `IMAGE_IMPORT_... * Imported = malloc(sizeof(IMAGE_IMPORT...)*(count - 1));`
-
   2. 각 함수별 역할
     - VA, Virtualsize, SizeofRaw, Ptr2Raw, Characteristics 기능별 체크
   3. 프로그램 흐름
