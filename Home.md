@@ -13,7 +13,7 @@
  6. Pull request 생성
 
 ## 규칙
- 1. 모든 팀원은 자신의 활동 내용을 Wiki page에 남긴다.
+ 1. 모든 팀원은 자신의 활동 내용을 [Wiki page](https://github.com/LaSTand/PEviewer/wiki)에 남긴다.
  2. 소스 코드를 수정하는 작업은 branch를 만들어서 개발한다.
  
 ## 팀 구성 및 역할
