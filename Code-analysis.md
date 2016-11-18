@@ -2,7 +2,7 @@
 
 * 소스 코드 분석
   1. [VS 2015에 맞게 코드 수정](https://github.com/LaSTand/PEviewer/commit/5710d3cc9548ca762d2ed05676f9d538700150f0)
-    - 28 line : `struct SectionInfo{...};`   -> typedef 선언
+    - 28 line : `struct SectionInfo{...};`   -> typedef 선언  
                 `typedef struct _SectionInfo{...} SectionInfo;`
                  
     - 92 line : `struct SectionInfo sinfo[NrOfSections];`  -> 구조체 배열(변수) 오류, 동적메모리 할당
