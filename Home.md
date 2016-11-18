@@ -18,4 +18,4 @@
  
 ## 팀 구성 및 역할
  1. 팀원은 총 5명
- 2. 구성원 및 역할
+ 2. [구성원 및 역할](https://github.com/LaSTand/PEviewer/wiki/Team-Members)
