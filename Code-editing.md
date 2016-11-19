@@ -11,5 +11,6 @@
     - 157 line : `IMAGE_IMPORT_... Imported[count -1];`   -> 92 line과 동일한 문제
                  `IMAGE_IMPORT_... * Imported = malloc(sizeof(IMAGE_IMPORT...)*(count - 1));`  
 
-2. Bug fix
+2. Bug fix and comment adding
+
 
