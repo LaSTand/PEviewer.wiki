@@ -49,7 +49,7 @@
       - Import Table의 크기 출력 및 ImagaeBase 출력
 
     6. Section Header
-      - print_section함수를 이용해서 각 섹션별 정보 출력
+      - print_section함수를 이용해서 각 섹션별 정보 출력  
 
     - 7. IAT(Import Address Table)
       - RAW2offset 함수를 이용해 IMAGE_DATA_DIRECTORY내 IMPORT Table 주소를 RAW OFFSET주소로 변경
