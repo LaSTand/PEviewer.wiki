@@ -2,7 +2,7 @@
     - 28 line : `struct SectionInfo{...};`   -> typedef 선언  
                 `typedef struct _SectionInfo{...} SectionInfo;`
                  
-    - 92 line : `struct SectionInfo sinfo[NrOfSections];`  -> 동적메모리 할당
+    - 92 line : `struct SectionInfo sinfo[NrOfSections];`  -> 동적메모리 할당  
                 `SectionInfo * sinfo = malloc(sizeof(SectionInfo)*NrOfSections);`
 
     - 146 line : `ImportDirAddr = RAW2offset(ImportsVA);`  -> 인자 수정  
