@@ -34,14 +34,14 @@
     1. Command line환경에서 PEviewer로 살펴 볼 .exe파일과 함께 실행
 
     2. DOS HEader
-        DOS Signature 확인(e_magic - MZ), PE헤더 주소 참조(e_lfanew)
+      - DOS Signature 확인(e_magic - MZ), PE헤더 주소 참조(e_lfanew)
 
     3. NT Header
-        PE signature 확인(Signature - PE)
+      - PE signature 확인(Signature - PE)
 
     4. NT Header(IMAGE_FILE_HEADER)
-        NumberOfSections를 통해 섹션 개수만큼 동적메모리 할당
-        OptionalHeader의 크기를 구해서 OptionalHeader크기만큼 파일에서 읽음
+      - NumberOfSections를 통해 섹션 개수만큼 동적메모리 할당
+      - OptionalHeader의 크기를 구해서 OptionalHeader크기만큼 파일에서 읽음
 
     5. NT Header(IMAGE_OPTIONAL_HEADER)
       - subsystem을 통해 (Driver File, GUI, CUI) 출력
