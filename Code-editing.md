@@ -11,7 +11,7 @@
     - 157 line : `IMAGE_IMPORT_... Imported[count -1];`   -> 92 line과 동일한 문제
                  `IMAGE_IMPORT_... * Imported = malloc(sizeof(IMAGE_IMPORT...)*(count - 1));`  
 
-2. Bug fix and comment adding(https://github.com/LaSTand/PEviewer/commit/62fd7a399b61405b6d7400d259052fd624446ec7)
+2. [Bug fix and comment adding](https://github.com/LaSTand/PEviewer/commit/62fd7a399b61405b6d7400d259052fd624446ec7)
 
 
 
