@@ -19,3 +19,7 @@
     - 72 line : 불필요 코드 제거 및 대체
     - 79 line : 실제 사용을 안하고 있어서, +84 line을 통해 파일 크기 출력(byte 단위)
     - 함수별 주석 추가
+
+3. [modify insecure code in main()](https://github.com/LaSTand/PEviewer/commit/21a9e91a19c062d27825b75c12b07ff7e515c4ac)
+    - 1 line : `#define _CRT_SECURE_NO_WARNINGS` 제거
+    - 76 line : ` p = fopen(argv[1], "rb");` -> `fopen_s(&p, argv[1], "rb");`
