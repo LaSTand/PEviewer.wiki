@@ -55,22 +55,22 @@ typedef struct _IMAGE_FILE_HEADER
 3. TimeDataStamp 파일 빌드 날짜 “요일 / 월 / 일 / 시 / 분 / 초 / 년”
 4. SizeOfOptionalHeader ‘IMAGE_OPTIONAL_HEADER32’ 구조체의 크기를 나타낸다
 5. Characteristics 파일에 대한 정보 포함
-******************************************************************
-Characteristics define 정보
-#define IMAGE_FILE_RELOCS_STRIPPED          0x0001 // Relocation info stripped from file
-#define IMAGE_FILE_EXECUTABLE_IMAGE         0x0002 // 실행 파일
-#define IMAGE_FILE_LINE_NUMS_STRIPPED       0x0004 // line numbers tripped from file
-#define IMAGE_FILE_LOCAL_SYMS_STRIPPED      0x0008 // Local symbols stripped from file
-#define IMAGE_FILE_AGGRESIVE_VS_TRIM        0x0010 // Agressively trin working set
-#define IMAGE_FILE_LARGE_ADDRESS_AWARE      0x0020 // app can handle >2gb addresses
-#define IMAGE_FILE_BYTES_REVERSED_LO        0x0080 // bytes of machine word are reversed
-#define IMAGE_FILE_32BIT_MACHINE            0x0100 // 32bit word machine
-#define IMAGE_FILE_DEBUG_STRIPPED           0x0200 // debugging info stripped from file in. DBG file
-#define IMAGE_FILE_REMOVABLE_RUN_FROM_SWAP  0x0400 // if image is on removable media, copy and run from the swqp file
-#define IMAGE_FILE_NET_RUN_FROM_SWAP        0x0800 // if image is on net, copy and run from the swap file
-#define IMAGE_FILE_SYSTEM                   0x1000 // system file
-#define IMAGE_FILE_DLL                      0x2000 // file is a DLL
-#define IMAGE_FILE_UP_SYSTEM_ONLY           0x4000 // file should only be run on a UP machine
-#define IMAGE_FILE_BYTES_REVERSED_HI        0x8000 // bytes of machine word are reversed
-*******************************************************************
-IMAGE_OPTIONAL_HEADER
+******************************************************************  
+Characteristics define 정보  
+#define IMAGE_FILE_RELOCS_STRIPPED          0x0001 // Relocation info stripped from file  
+#define IMAGE_FILE_EXECUTABLE_IMAGE         0x0002 // 실행 파일  
+#define IMAGE_FILE_LINE_NUMS_STRIPPED       0x0004 // line numbers tripped from file  
+#define IMAGE_FILE_LOCAL_SYMS_STRIPPED      0x0008 // Local symbols stripped from file  
+#define IMAGE_FILE_AGGRESIVE_VS_TRIM        0x0010 // Agressively trin working set  
+#define IMAGE_FILE_LARGE_ADDRESS_AWARE      0x0020 // app can handle >2gb addresses  
+#define IMAGE_FILE_BYTES_REVERSED_LO        0x0080 // bytes of machine word are reversed  
+#define IMAGE_FILE_32BIT_MACHINE            0x0100 // 32bit word machine  
+#define IMAGE_FILE_DEBUG_STRIPPED           0x0200 // debugging info stripped from file in. DBG file  
+#define IMAGE_FILE_REMOVABLE_RUN_FROM_SWAP  0x0400 // if image is on removable media, copy and run from the swqp file  
+#define IMAGE_FILE_NET_RUN_FROM_SWAP        0x0800 // if image is on net, copy and run from the swap file  
+#define IMAGE_FILE_SYSTEM                   0x1000 // system file  
+#define IMAGE_FILE_DLL                      0x2000 // file is a DLL  
+#define IMAGE_FILE_UP_SYSTEM_ONLY           0x4000 // file should only be run on a UP machine  
+#define IMAGE_FILE_BYTES_REVERSED_HI        0x8000 // bytes of machine word are reversed  
+*******************************************************************  
+IMAGE_OPTIONAL_HEADER  
