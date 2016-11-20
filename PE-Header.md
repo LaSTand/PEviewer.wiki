@@ -56,6 +56,7 @@ typedef struct _IMAGE_FILE_HEADER
 4. SizeOfOptionalHeader ‘IMAGE_OPTIONAL_HEADER32’ 구조체의 크기를 나타낸다
 5. Characteristics 파일에 대한 정보 포함
 ******************************************************************
+Characteristics define 정보
 #define IMAGE_FILE_RELOCS_STRIPPED          0x0001 // Relocation info stripped from file
 #define IMAGE_FILE_EXECUTABLE_IMAGE         0x0002 // 실행 파일
 #define IMAGE_FILE_LINE_NUMS_STRIPPED       0x0004 // line numbers tripped from file
@@ -71,4 +72,5 @@ typedef struct _IMAGE_FILE_HEADER
 #define IMAGE_FILE_DLL                      0x2000 // file is a DLL
 #define IMAGE_FILE_UP_SYSTEM_ONLY           0x4000 // file should only be run on a UP machine
 #define IMAGE_FILE_BYTES_REVERSED_HI        0x8000 // bytes of machine word are reversed
+*******************************************************************
 IMAGE_OPTIONAL_HEADER
