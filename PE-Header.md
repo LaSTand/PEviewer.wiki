@@ -33,4 +33,42 @@ DOS 스터브(Stub)는 DOS에서 사용하는 코드를 담고 있다. 이 데�
 
 3. NT Header
 DOS Stub 부분을 지나면 아스키 값으로 ‘PE’라고 표시된 글씨를 확인할 수 있다. 이 지점부터가 NT 헤더(Header)라고 볼 수 있는데, PE는 헥스(Hex) 값으로 0x50 0x45 0x00 0x00라는 값으로 표현된다. NT 헤더의 크기는 0xF8이며, 해당 데이터의 크기는 파일 헤더(File Header)와 옵셔널 헤더(Optional Header)를 포함한 크기이다. 즉, 이 데이터의 크기는 NT 헤더 시그니처(PE) + 파일 헤더 + 옵셔널 헤더인 것이다.
- 
+
+Signature- PE 헤더 시작을 의미하는 ‘PE’
+IMAGE_FILE_Header - 
+
+***********************************************************************
+구조체의 구성요소는 아래와 같다.
+typedef struct _IMAGE_FILE_HEADER
+{
+     WORD Machine;
+     WORD NumberOfSections;
+     DWORD TimeDataStamp;
+     DWORD PointerToSymbolTable;
+     DWORD NumberOfSymbols;
+     WORD SizeOfOptionalHeader;
+     WORD Characteristics;
+}
+1. Machine 파일이 어느 CPU에서 실행되는지에 대한 정보를 저장
+
+2. NumberOfSections 섹션의 개수, 0보다 커야하며 실제 개수와 다르면 실행 에러가 발생한다.
+3. TimeDataStamp 파일 빌드 날짜 “요일 / 월 / 일 / 시 / 분 / 초 / 년”
+4. SizeOfOptionalHeader ‘IMAGE_OPTIONAL_HEADER32’ 구조체의 크기를 나타낸다
+5. Characteristics 파일에 대한 정보 포함
+******************************************************************
+#define IMAGE_FILE_RELOCS_STRIPPED          0x0001 // Relocation info stripped from file
+#define IMAGE_FILE_EXECUTABLE_IMAGE         0x0002 // 실행 파일
+#define IMAGE_FILE_LINE_NUMS_STRIPPED       0x0004 // line numbers tripped from file
+#define IMAGE_FILE_LOCAL_SYMS_STRIPPED      0x0008 // Local symbols stripped from file
+#define IMAGE_FILE_AGGRESIVE_VS_TRIM        0x0010 // Agressively trin working set
+#define IMAGE_FILE_LARGE_ADDRESS_AWARE      0x0020 // app can handle >2gb addresses
+#define IMAGE_FILE_BYTES_REVERSED_LO        0x0080 // bytes of machine word are reversed
+#define IMAGE_FILE_32BIT_MACHINE            0x0100 // 32bit word machine
+#define IMAGE_FILE_DEBUG_STRIPPED           0x0200 // debugging info stripped from file in. DBG file
+#define IMAGE_FILE_REMOVABLE_RUN_FROM_SWAP  0x0400 // if image is on removable media, copy and run from the swqp file
+#define IMAGE_FILE_NET_RUN_FROM_SWAP        0x0800 // if image is on net, copy and run from the swap file
+#define IMAGE_FILE_SYSTEM                   0x1000 // system file
+#define IMAGE_FILE_DLL                      0x2000 // file is a DLL
+#define IMAGE_FILE_UP_SYSTEM_ONLY           0x4000 // file should only be run on a UP machine
+#define IMAGE_FILE_BYTES_REVERSED_HI        0x8000 // bytes of machine word are reversed
+IMAGE_OPTIONAL_HEADER
