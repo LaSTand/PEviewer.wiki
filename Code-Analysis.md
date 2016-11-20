@@ -1,5 +1,4 @@
 ## Code Analysis
-```C
   1. 함수별 역할
     - `void print_section(SectionInfo *sinfo);`  
       섹션 구조체가 가지고 있는 정보를 출력해주는 역할 수행  
@@ -42,4 +41,3 @@
       - IMAGE_IMPORT_DESCRIPTOR가 몇개 존재하는지 구함(count변수 -1)만큼의 Import DLL이 존재한다는 것임.
       - RAW2offset 함수를 이용해 각각의 IMAGE_IMPORT_DESCRIPTOR내의 INT 값을 RAW OFFSET으로 변경
       - 구해진 RAW OFFSET주소를 참조해 Import하는 DLL 이름을 출력
-```
