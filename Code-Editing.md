@@ -23,3 +23,7 @@
  3. [modify insecure code in main()](https://github.com/LaSTand/PEviewer/commit/21a9e91a19c062d27825b75c12b07ff7e515c4ac)
     - 1 line : `#define _CRT_SECURE_NO_WARNINGS` 제거
     - 76 line : ` p = fopen(argv[1], "rb");` -> `fopen_s(&p, argv[1], "rb");`
+
+ 4. [Modify an initialization error](https://github.com/LaSTand/PEviewer/commit/bf7c7e55f37510c5dc8ae777857b69c5745da3a4)
+    - 110 line: malloc 수정, 형식 엔티티 초기화 수정
+    - 160 line: malloc 수정, 형식 엔티티 초기화 수정
