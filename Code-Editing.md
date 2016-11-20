@@ -13,7 +13,7 @@
 
 2. [Bug fix and comment adding](https://github.com/LaSTand/PEviewer/commit/62fd7a399b61405b6d7400d259052fd624446ec7)
     - 7 line : `#define LENGTHOFNAME 20`추가로 파일길이 제한
-    - 60 line : `char buffer[20] 제거 -> argv[1]을 그대로 사용
+    - 60 line : `char buffer[20]` 제거 -> argv[1]을 그대로 사용
     - 67~68 line : 불필요한 코드 제거
     - + 66~72 line : input file의 길이를 체크한다. - BOF 방지
     - 72 line : 불필요 코드 제거 및 대체
