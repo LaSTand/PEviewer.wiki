@@ -1,4 +1,3 @@
-# Code Analysis
 ##  1. 함수별 역할
     - `void print_section(SectionInfo *sinfo);`  
       섹션 구조체가 가지고 있는 정보를 출력해주는 역할 수행  
