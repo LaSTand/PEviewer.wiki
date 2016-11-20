@@ -7,8 +7,10 @@ PE File Format
 
 
 PE 파일의 종류 / 파일종류캡쳐사진
+
  
 그림 / PE 기본 구조 , PE구조체 구성
+![](C:\Users\SON\Desktop\ESS 실습\1.PNG)
 
 -PE 헤더는 DOS Header + DOS Stub + NT Header(File Header + Optional Header) + Section Headers를 포함하고 있으며, PE 바디는 여러 섹션(Section)을 포함하고 있다. 
 
