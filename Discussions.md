@@ -6,7 +6,7 @@
  - [PE 구조 조사](https://github.com/LaSTand/PEviewer/wiki/PE-Header)
 
 * 새로운 기능 추가
- - strings.exe 기능 추가
+ - strings.exe 기능 추가 - 옵션
  - 각 DLL별 import 함수출력
  - Packer 탐지기능(일부) - 옵션
  - Virustotal 연동 - 옵션
