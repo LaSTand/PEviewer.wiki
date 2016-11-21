@@ -15,7 +15,7 @@
     - 7 line : `#define LENGTHOFNAME 20`추가로 파일길이 제한
     - 60 line : `char buffer[20]` 제거 -> argv[1]을 그대로 사용
     - 67~68 line : 불필요한 코드 제거
-    - + 66~72 line : input file의 길이를 체크한다. - BOF 방지
+    - + 66~72 line : input file의 길이를 체크한다. - 기존 : 널 문자오류, 현재 : BOF 방지 및 널 문자오류 제거
     - 72 line : 불필요 코드 제거 및 대체
     - 79 line : 실제 사용을 안하고 있어서, +84 line을 통해 파일 크기 출력(byte 단위)
     - 함수별 주석 추가
