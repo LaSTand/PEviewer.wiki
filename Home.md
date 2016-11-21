@@ -1,4 +1,5 @@
 ## 버스기사아구몬
+![아구몬](http://thumbnail.egloos.net/700x0/http://pds26.egloos.com/pds/201603/08/49/b0012149_56dee482b53e3.jpg)
 
  이 GitHub은 2016년 가을 '오픈 소스 SW개론' 수업의 팀프로젝트를 위한 활동
 
