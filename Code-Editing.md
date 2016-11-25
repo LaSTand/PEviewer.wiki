@@ -25,5 +25,5 @@
     - 76 line : ` p = fopen(argv[1], "rb");` -> `fopen_s(&p, argv[1], "rb");`
 
  4. [Modify an initialization error](https://github.com/LaSTand/PEviewer/commit/bf7c7e55f37510c5dc8ae777857b69c5745da3a4)
-    - 110 line: malloc 수정, 형식 엔티티 초기화 수정
-    - 160 line: malloc 수정, 형식 엔티티 초기화 수정
+    - 110 line : malloc 수정, 형식 엔티티 초기화 수정
+    - 160 line : malloc 수정, 형식 엔티티 초기화 수정
