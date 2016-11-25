@@ -1,7 +1,7 @@
 ##Code Analysis
 
  1. 함수별 역할
-    - `void print_section(SectionInfo *sinfo);`  
+    - `void print_section(SectionInfo *sinfo);'
       섹션 구조체가 가지고 있는 정보를 출력해주는 역할 수행  
       출력 : Virtual Address, Virtual Size, Pointer To Raw Data, Size of Raw Data,  
             Characteristics(섹션 속성)  
@@ -13,13 +13,13 @@
 
   
  2. 구조체 
-    - `SectionInfo` : 섹션 정보를 담고있음, `print_section`함수가 구조체 내용출력  
+    - `SectionInfo` : 섹션 정보를 담고있음, `print_section` 함수가 구조체 내용출력  
 
   
  3. 프로그램 흐름  
     1. Command line환경에서 PEviewer로 살펴 볼 .exe파일과 함께 실행
 
-    2. DOS HEader
+    2. DOS Header
       - DOS Signature 확인(e_magic - MZ), PE헤더 주소 참조(e_lfanew)
 
     3. NT Header
