@@ -2,3 +2,9 @@
     - `IMAGE_IMPORT_DESCRIPTOR`의 갯수만큼 IAT 참조  
     - `IMAGE_IMPORT_DESCRIPTOR`내의 FirstThunk 멤버를 이용 -> IAT 참조 -> 모든 함수 출력  
     -  다른 peview 도구와 비교해봤을 때 함수 몇개가 출력되지 않음.(구현 예정)
+
+[2. 선택을 통한 section 내용 출력 기능 추가]
+https://github.com/LaSTand/PEviewer/tree/modified_Jseop
+    - 기존에는 모든 section을 출력을 출력
+    - 수정을 통해 원하는 section만 출력하거나 전체 section 출력 가능
+    - section 뿐만 아니라 다른 부분에 있어서도 원하는 부분 출력 구현 예정
