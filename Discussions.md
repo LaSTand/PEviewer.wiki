@@ -5,7 +5,7 @@
  - [VS2015 컴파일 이슈](https://github.com/LaSTand/PEviewer/wiki/Code-Editing)
   - Code 수정 완료
  - [PE 구조 조사](https://github.com/LaSTand/PEviewer/wiki/PE-Header)  
- - [새로운 기능 추가]
+ - [새로운 기능 추가](https://github.com/LaSTand/PEviewer/wiki/Code Adding)
 
 ### 새로운 기능 추가
  - dll 내에서 어떤 함수를 사용하는지도 보여주는 기능을 추가!!
