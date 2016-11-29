@@ -72,7 +72,7 @@ Characteristics define 정보
 *******************************************************************  
 IAT(Import Address Table)   
 참조하는 DLL의 함수 위치를 담고 있는 테이블   
-
+![](https://raw.githubusercontent.com/little0415/PEviewer/PEmodification/IAT.JPG)
 DLL(Dynamic Linked Library)  
 라이브러리를 필요할 때마다 불러서 사용하기 위해 별도의 파일로 구성한것  
 Explicit Linking : 프로그램내에서 사용되는 순간에 로딩하고 사용이 끝나면 메모리에서 해제  
@@ -81,7 +81,7 @@ Implicit Linking : 프로그램 시작할 때 같이 로딩되어 프로그램 �
 ---------------------------------------------------------------------------------------  
 IMAGE_IMPORT_DESCRIPTOR  
 어떤 라이브러리를 import 하고 있는지 명시하고 있는 구조체  
-그림  
+![](https://raw.githubusercontent.com/little0415/PEviewer/PEmodification/descriptor.JPG)
     
 OriginalFirstThunk : INT(Import Name Table)의 주소(RVA)  
 Name : Library 이름 문자열의 주소(RVA)  
