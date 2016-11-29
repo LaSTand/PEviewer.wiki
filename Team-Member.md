@@ -18,4 +18,5 @@
  - [Github](https://github.com/SSon)
 * 122313 배진섭
  - 소스 코드 분석 및 수정
+ - 소스 코드 기능 업데이트
  - [Github](https://github.com/JSeop)
