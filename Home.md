@@ -13,7 +13,7 @@
  1. 오픈 소스 탐색 및 선정
  2. [선정된 오픈 소스 분석](https://github.com/LaSTand/PEviewer/wiki/Code-analysis)
  3. [분석 결과를 토대로 개선 방안 토의](https://github.com/LaSTand/PEviewer/wiki/Discussions)
- 4. 소스 코드 수정 및 적용
+ 4. [소스 코드 수정 및 적용](https://github.com/LaSTand/PEviewer/wiki/Code-Adding)
  5. 테스트
  6. Pull request 생성
 
