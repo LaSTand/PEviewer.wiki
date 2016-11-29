@@ -5,7 +5,7 @@
 PE File Format
 -PE(Portable Executable)파일은 기존 UNIX에서 사용되는 COFF(Common Object File Format)을 기반으로 Microsoft에서 만든 Windows 운영체제에서 사용되는 실행 파일 형식이다.
 
-
+![](https://www.google.co.kr/imgres?imgurl=http%3A%2F%2Fcfile24.uf.tistory.com%2Foriginal%2F1746EB1D49C90896954C7E&imgrefurl=http%3A%2F%2Fwww.reversecore.com%2F18&docid=nWDr2LUVv1V9-M&tbnid=zmiGgJkWbS290M%3A&vet=1&w=502&h=588&bih=696&biw=1234&ved=0ahUKEwjx9bG--83QAhUIu7wKHWFlBS4QMwgcKAEwAQ&iact=mrc&uact=8)
 PE 파일의 종류 / 파일종류캡쳐사진
 
  
