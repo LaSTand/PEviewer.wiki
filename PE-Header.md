@@ -10,7 +10,7 @@ PE File Format
 -PE 헤더는 DOS Header + DOS Stub + NT Header(File Header + Optional Header) + Section Headers를 포함하고 있으며, PE 바디는 여러 섹션(Section)을 포함하고 있다. 
 
 
-
+![](https://raw.githubusercontent.com/little0415/PEviewer/PEmodification/PE.JPG)
 
 PE 상세 구조
 
