@@ -7,7 +7,6 @@
  1. 오픈 소스를 분석한다.
  2. git과 GitHub를 활용하여 팀 프로젝트를 수행한다.
  3. 기존 오픈 소스에 새로운 기능을 추가한다.
- 4. 추가한 기능을 테스트 한 뒤, 원작자에 Pull Request를 한다.
 
 ## 계획
  1. [오픈 소스 탐색 및 선정](https://github.com/pr3wtd/PEviewer)
@@ -15,7 +14,6 @@
  3. [분석 결과를 토대로 개선 방안 토의](https://github.com/LaSTand/PEviewer/wiki/Discussions)
  4. [소스 코드 수정 및 적용](https://github.com/LaSTand/PEviewer/wiki/Code-Adding)
  5. [테스트 및 합병](https://github.com/LaSTand/PEviewer/wiki/Test-and-Merge-Issue)
- 6. Pull request 생성
 
 ## 규칙
  1. 모든 팀원은 자신의 활동 내용을 [Wiki page](https://github.com/LaSTand/PEviewer/wiki)에 남긴다.
