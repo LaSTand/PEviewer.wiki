@@ -8,7 +8,7 @@
   - 수정을 통해 원하는 section만 출력하거나 전체 section 출력 가능
   - section 뿐만 아니라 다른 부분에 있어서도 원하는 부분 출력 구현 예정
 
-[3. 구조체 기반 파일 중요 정보 출력](https://github.com/LaSTand/PEviewer/tree/SSonn)_기복
+[3. 구조체 기반 파일 중요 정보 출력_기복](https://github.com/LaSTand/PEviewer/tree/SSonn)
   - NT Header 구조체 기반 정보 출력 
        (Machine / NumberOfSections / TimeDataStamp / SizeOfOptional Header / Charateristic)
   - Optional Header 구조체 기반 정보 출력
