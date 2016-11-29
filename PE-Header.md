@@ -86,9 +86,9 @@ Implicit Linking : 프로그램 시작할 때 같이 로딩되어 프로그램 �
 ---------------------------------------------------------------------------------------  
 IMAGE_IMPORT_DESCRIPTOR  
 어떤 라이브러리를 import 하고 있는지 명시하고 있는 구조체  
-----  
+  
 그림  
-----  
+    
 OriginalFirstThunk : INT(Import Name Table)의 주소(RVA)  
 Name : Library 이름 문자열의 주소(RVA)  
 FirstThunk : IAT(Import Address Table)의 주소(RVA)  
