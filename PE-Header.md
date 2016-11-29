@@ -3,14 +3,10 @@
 
 ## 차례 1
 PE File Format
--PE(Portable Executable)파일은 기존 UNIX에서 사용되는 COFF(Common Object File Format)을 기반으로 Microsoft에서 만든 Windows 운영체제에서 사용되는 실행 파일 형식이다.
-
 ![](http://cfile5.uf.tistory.com/image/23764E425601FBB50B94B3)
 
- 
-그림 / PE 기본 구조 , PE구조체 구성
-![](C:\Users\SON\Desktop\ESS 실습\1.PNG)
 
+-PE(Portable Executable)파일은 기존 UNIX에서 사용되는 COFF(Common Object File Format)을 기반으로 Microsoft에서 만든 Windows 운영체제에서 사용되는 실행 파일 형식이다.
 -PE 헤더는 DOS Header + DOS Stub + NT Header(File Header + Optional Header) + Section Headers를 포함하고 있으며, PE 바디는 여러 섹션(Section)을 포함하고 있다. 
 
 
